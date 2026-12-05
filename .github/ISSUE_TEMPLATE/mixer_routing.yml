@@ -1,0 +1,24 @@
+name: Mixer routing
+description: Share how you set up a mixer that isn't in the guide yet
+labels: [mixer-guide]
+body:
+  - type: input
+    id: mixer
+    attributes: {label: Mixer (model and firmware), placeholder: "Behringer X32 with X-USB card, 4.13"}
+    validations: {required: true}
+  - type: input
+    id: computer
+    attributes: {label: Computer and driver, placeholder: "Windows 11, Behringer X-USB ASIO driver"}
+  - type: textarea
+    id: usb
+    attributes: {label: USB mode, description: "Which menu/setting gives multichannel USB, and how many channels does PA Pilot see?"}
+    validations: {required: true}
+  - type: textarea
+    id: routing
+    attributes:
+      label: Routing steps
+      description: "How you got (1) the measurement mic to the computer, (2) PA Pilot's output to a channel → Main LR, and (3) the reference (direct out) back to the computer. Which In/Out numbers did you choose in PA Pilot?"
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes: {label: Anything else?, description: "Gotchas, screenshots, how the result sounded."}

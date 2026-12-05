@@ -1,0 +1,32 @@
+PA Pilot – Beta License
+Copyright (c) 2026 the PA Pilot developer. All rights reserved.
+
+1. Free to use. You may download, install and use PA Pilot free of charge, for
+   any purpose, including paid work as a sound engineer and use in churches,
+   schools and other organisations.
+
+2. Sharing. You may share the official download link freely. Please don't
+   redistribute modified copies or sell PA Pilot or any part of it.
+
+3. Beta software. PA Pilot is a beta version. It may contain errors, and its
+   suggestions are not a substitute for your own judgement and hearing.
+
+4. Safety. PA Pilot plays test signals that can be very loud. You are
+   responsible for protecting your hearing, the hearing of others and your
+   equipment: start at a low level, wear hearing protection and keep speaker
+   processing and limiters engaged.
+
+5. No warranty. PA PILOT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+6. Limitation of liability. TO THE EXTENT PERMITTED BY LAW, THE DEVELOPER IS
+   NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING DAMAGE TO
+   EQUIPMENT, HEARING OR EVENTS, ARISING FROM THE USE OF PA PILOT.
+
+7. Third-party software. PA Pilot includes open-source components (such as
+   NumPy, SciPy, Matplotlib, PortAudio/sounddevice, pywebview and segno), each
+   under its own licence.
+
+The developer may release later versions under different terms, for example
+as open source.

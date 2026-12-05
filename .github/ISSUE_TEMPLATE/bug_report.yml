@@ -1,0 +1,23 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: {label: PA Pilot version, description: "Shown at the bottom of the ? help page", placeholder: "0.9.0b1"}
+    validations: {required: true}
+  - type: input
+    id: mixer
+    attributes: {label: Mixer (model and firmware), placeholder: "Allen & Heath CQ-20B, 1.1.0"}
+    validations: {required: true}
+  - type: input
+    id: computer
+    attributes: {label: Computer, placeholder: "Windows 11 / macOS 15 on M2"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What happened?, description: "What you did, what you expected and what happened. Screenshots help."}
+    validations: {required: true}
+  - type: textarea
+    id: diag
+    attributes: {label: Diagnostics, description: "In PA Pilot: press ? → Copy diagnostics, and paste here.", render: text}
